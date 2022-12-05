@@ -19,8 +19,8 @@
     "typescript": "3.7.4"
   },
   "scripts": {
-    "build": "yarn lint && cp src/index.html.tpl src/index.html && NODE_ENV=production parcel build src/index.html --no-cache --no-source-maps",
-    "dev": "yarn clean && parcel src/index.html -p 3000",
+    "build": "node init && yarn lint && cp src/index.html.tpl src/index.html && NODE_ENV=production parcel build src/index.html --no-cache --no-source-maps",
+    "dev": "node init && yarn clean && parcel src/index.html -p 3000",
     "lint": "tsc --noEmit --skipLibCheck && eslint 'src/**/*.{js,ts,tsx}' --max-warnings=0",
     "format": "eslint 'src/**/*.{js,ts,tsx}' --max-warnings=0 --fix",
     "clean": "rm -rf .cache && rm -rf ./dist/* && mkdir -p ./dist"
